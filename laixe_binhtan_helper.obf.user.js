@@ -1,9 +1,9 @@
 ﻿// ==UserScript==
 // @name         LAI XE Binh Tan - Anti-Cheat Bypass & Fast Timer
 // @namespace    https://meet.daotaolaixebinhtan.edu.vn/
-// @version      1.0.3
+// @version      1.0.4
 // @description  Bypass contextmenu/DevTools/visibility anti-cheat and accelerate lesson timers on meet.daotaolaixebinhtan.edu.vn
-// @author       Astrix | @ASTRIXIOS
+// @author       m1n6
 // @match        https://meet.daotaolaixebinhtan.edu.vn/*
 // @updateURL    https://raw.githubusercontent.com/valzevox/laixe-binhtan-helper/main/laixe_binhtan_helper.obf.user.js
 // @downloadURL  https://raw.githubusercontent.com/valzevox/laixe-binhtan-helper/main/laixe_binhtan_helper.obf.user.js
